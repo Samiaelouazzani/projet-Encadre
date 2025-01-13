@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1736769384 source:c:\users\asus\desktop\samia projet tp\projet sam\gestion_location.c
+	"gestion_location.h"
+
+1736769463 c:\users\asus\desktop\samia projet tp\projet sam\gestion_location.h
+	<stdio.h>
+	<string.h>
+
+1736769384 source:c:\users\asus\desktop\samia projet tp\projet sam\main.c
+	"gestion_location.h"
+
