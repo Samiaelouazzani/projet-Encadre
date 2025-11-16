@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informatique Responsable - Consommation et Production Durable</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="loading-screen">
+        <div class="loader"></div>
+        <p>Chargement de la présentation...</p>
+    </div>
+
+    <div id="canvas-container"></div>
+
+    <div id="navigation">
+        <button id="prev-btn" class="nav-btn">◀ Précédent</button>
+        <div id="slide-counter">
+            <span id="current-slide">1</span> / <span id="total-slides">12</span>
+        </div>
+        <button id="next-btn" class="nav-btn">Suivant ▶</button>
+    </div>
+
+    <div id="content-overlay">
+        <div class="slide-content" data-slide="1">
+            <h1 class="main-title">Informatique Responsable</h1>
+            <h2 class="subtitle">Consommation et Production Durable</h2>
+            <div class="intro-text">
+                <p>Objectif de Développement Durable n°12</p>
+                <p class="highlight">Établir des modes de consommation et de production durables</p>
+            </div>
+        </div>
+
+        <div class="slide-content" data-slide="2">
+            <h2>📊 L'Impact du Numérique</h2>
+            <div class="content-grid">
+                <div class="stat-card">
+                    <h3>4%</h3>
+                    <p>des émissions mondiales de GES</p>
+                </div>
+                <div class="stat-card">
+                    <h3>10%</h3>
+                    <p>de l'électricité mondiale</p>
+                </div>
+                <div class="stat-card">
+                    <h3>53,6 Mt</h3>
+                    <p>de déchets électroniques en 2019</p>
+                </div>
+                <div class="stat-card">
+                    <h3>70%</h3>
+                    <p>de l'impact dû à la fabrication</p>
+                </div>
+            </div>
+            <p class="note">Le secteur numérique croît de 6% par an</p>
+        </div>
+
+        <div class="slide-content" data-slide="3">
+            <h2>🌍 Les Enjeux Environnementaux</h2>
+            <div class="list-container">
+                <div class="list-item">
+                    <h3>Épuisement des Ressources</h3>
+                    <ul>
+                        <li>Métaux rares (cobalt, lithium, terres rares)</li>
+                        <li>Extraction minière destructrice</li>
+                        <li>Ressources non renouvelables</li>
+                    </ul>
+                </div>
+                <div class="list-item">
+                    <h3>Pollution</h3>
+                    <ul>
+                        <li>Déchets électroniques toxiques</li>
+                        <li>Pollution de l'eau et des sols</li>
+                        <li>Émissions de CO2</li>
+                    </ul>
+                </div>
+                <div class="list-item">
+                    <h3>Consommation Énergétique</h3>
+                    <ul>
+                        <li>Data centers énergivores</li>
+                        <li>Refroidissement massif</li>
+                        <li>Réseaux de télécommunication</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide-content" data-slide="4">
+            <h2>💻 Cycle de Vie d'un Équipement</h2>
+            <div class="lifecycle-container">
+                <div class="lifecycle-stage">
+                    <div class="stage-number">1</div>
+                    <h3>Extraction</h3>
+                    <p>Mines de métaux rares</p>
+                    <p class="impact">Impact: 🔴 Très élevé</p>
+                </div>
+                <div class="lifecycle-stage">
+                    <div class="stage-number">2</div>
+                    <h3>Fabrication</h3>
+                    <p>Assemblage des composants</p>
+                    <p class="impact">Impact: 🔴 70% de l'empreinte</p>
+                </div>
+                <div class="lifecycle-stage">
+                    <div class="stage-number">3</div>
+                    <h3>Transport</h3>
+                    <p>Distribution mondiale</p>
+                    <p class="impact">Impact: 🟡 Moyen</p>
+                </div>
+                <div class="lifecycle-stage">
+                    <div class="stage-number">4</div>
+                    <h3>Utilisation</h3>
+                    <p>Consommation électrique</p>
+                    <p class="impact">Impact: 🟡 20% de l'empreinte</p>
+                </div>
+                <div class="lifecycle-stage">
+                    <div class="stage-number">5</div>
+                    <h3>Fin de vie</h3>
+                    <p>Recyclage ou décharge</p>
+                    <p class="impact">Impact: 🟢 Variable</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide-content" data-slide="5">
+            <h2>♻️ Principes de l'Informatique Responsable</h2>
+            <div class="principles-grid">
+                <div class="principle-card">
+                    <h3>🔄 Économie Circulaire</h3>
+                    <ul>
+                        <li>Réutilisation des équipements</li>
+                        <li>Reconditionnement</li>
+                        <li>Recyclage des composants</li>
+                        <li>Réparation plutôt que remplacement</li>
+                    </ul>
+                </div>
+                <div class="principle-card">
+                    <h3>⚡ Efficacité Énergétique</h3>
+                    <ul>
+                        <li>Optimisation du code</li>
+                        <li>Green hosting</li>
+                        <li>Virtualisation</li>
+                        <li>Extinction automatique</li>
+                    </ul>
+                </div>
+                <div class="principle-card">
+                    <h3>🎯 Sobriété Numérique</h3>
+                    <ul>
+                        <li>Limiter les fonctionnalités superflues</li>
+                        <li>Allonger la durée de vie</li>
+                        <li>Acheter uniquement le nécessaire</li>
+                        <li>Éviter l'obsolescence programmée</li>
+                    </ul>
+                </div>
+                <div class="principle-card">
+                    <h3>🌱 Éco-conception</h3>
+                    <ul>
+                        <li>Design minimaliste</li>
+                        <li>Accessibilité</li>
+                        <li>Performance optimisée</li>
+                        <li>Compatibilité multi-appareils</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide-content" data-slide="6">
+            <h2>🛠️ Bonnes Pratiques - Matériel</h2>
+            <div class="practices-container">
+                <div class="practice-section">
+                    <h3>Achat Responsable</h3>
+                    <ul>
+                        <li>✓ Privilégier le reconditionné</li>
+                        <li>✓ Choisir des labels (EPEAT, TCO, Energy Star)</li>
+                        <li>✓ Vérifier la réparabilité (indice de réparabilité)</li>
+                        <li>✓ Éviter le suréquipement</li>
+                        <li>✓ Mutualiser les ressources</li>
+                    </ul>
+                </div>
+                <div class="practice-section">
+                    <h3>Utilisation Optimale</h3>
+                    <ul>
+                        <li>✓ Éteindre les appareils non utilisés</li>
+                        <li>✓ Activer les modes économie d'énergie</li>
+                        <li>✓ Nettoyer régulièrement (poussière)</li>
+                        <li>✓ Mettre à jour les logiciels</li>
+                        <li>✓ Utiliser des multiprises avec interrupteur</li>
+                    </ul>
+                </div>
+                <div class="practice-section">
+                    <h3>Fin de Vie</h3>
+                    <ul>
+                        <li>✓ Donner ou revendre</li>
+                        <li>✓ Recycler dans des points de collecte</li>
+                        <li>✓ Effacer les données personnelles</li>
+                        <li>✓ Récupérer les pièces détachées</li>
+                        <li>✓ Ne jamais jeter à la poubelle</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide-content" data-slide="7">
+            <h2>💾 Bonnes Pratiques - Logiciels</h2>
+            <div class="software-practices">
+                <div class="practice-category">
+                    <h3>Développement</h3>
+                    <ul>
+                        <li>Code optimisé et léger</li>
+                        <li>Compression des ressources</li>
+                        <li>Lazy loading</li>
+                        <li>Mise en cache efficace</li>
+                        <li>Éviter les frameworks lourds</li>
+                        <li>Tests de performance</li>
+                    </ul>
+                </div>
+                <div class="practice-category">
+                    <h3>Hébergement</h3>
+                    <ul>
+                        <li>Serveurs verts (énergies renouvelables)</li>
+                        <li>CDN pour réduire la distance</li>
+                        <li>Optimisation des requêtes</li>
+                        <li>Compression GZIP/Brotli</li>
+                        <li>Images optimisées (WebP, AVIF)</li>
+                        <li>Monitoring de la consommation</li>
+                    </ul>
+                </div>
+                <div class="practice-category">
+                    <h3>Utilisation</h3>
+                    <ul>
+                        <li>Fermer les onglets inutiles</li>
+                        <li>Vider le cache régulièrement</li>
+                        <li>Désinstaller les applications inutilisées</li>
+                        <li>Bloquer les publicités</li>
+                        <li>Limiter l'autoplay vidéo</li>
+                        <li>Favoriser le téléchargement vs streaming</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide-content" data-slide="8">
+            <h2>📧 Bonnes Pratiques - Données</h2>
+            <div class="data-practices">
+                <div class="data-section">
+                    <h3>Emails</h3>
+                    <ul>
+                        <li>Supprimer les emails inutiles</li>
+                        <li>Se désabonner des newsletters</li>
+                        <li>Éviter les pièces jointes lourdes</li>
+                        <li>Utiliser des liens de partage</li>
+                        <li>Nettoyer la boîte régulièrement</li>
+                    </ul>
+                    <p class="stat-highlight">1 email = 4g à 50g de CO2</p>
+                </div>
+                <div class="data-section">
+                    <h3>Cloud & Stockage</h3>
+                    <ul>
+                        <li>Supprimer les doublons</li>
+                        <li>Archiver localement</li>
+                        <li>Limiter la synchronisation</li>
+                        <li>Compresser les fichiers</li>
+                        <li>Éviter le stockage inutile</li>
+                    </ul>
+                    <p class="stat-highlight">1 Go stocké = 20 kg CO2/an</p>
+                </div>
+                <div class="data-section">
+                    <h3>Streaming & Vidéo</h3>
+                    <ul>
+                        <li>Réduire la qualité vidéo</li>
+                        <li>Désactiver l'autoplay</li>
+                        <li>Privilégier l'audio</li>
+                        <li>Télécharger pour revoir</li>
+                        <li>Utiliser le WiFi vs 4G/5G</li>
+                    </ul>
+                    <p class="stat-highlight">Streaming = 60% du trafic web</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide-content" data-slide="9">
+            <h2>🏢 Informatique Responsable en Entreprise</h2>
+            <div class="enterprise-container">
+                <div class="enterprise-pillar">
+                    <h3>Stratégie</h3>
+                    <ul>
+                        <li>Politique Green IT</li>
+                        <li>Objectifs mesurables</li>
+                        <li>Budget dédié</li>
+                        <li>Responsable RSE numérique</li>
+                        <li>Audit régulier</li>
+                    </ul>
+                </div>
+                <div class="enterprise-pillar">
+                    <h3>Infrastructure</h3>
+                    <ul>
+                        <li>Data centers éco-conçus</li>
+                        <li>Virtualisation maximale</li>
+                        <li>Refroidissement optimisé</li>
+                        <li>Énergies renouvelables</li>
+                        <li>PUE < 1.5</li>
+                    </ul>
+                </div>
+                <div class="enterprise-pillar">
+                    <h3>Équipements</h3>
+                    <ul>
+                        <li>Parc informatique optimisé</li>
+                        <li>Politique BYOD</li>
+                        <li>Reconditionnement prioritaire</li>
+                        <li>Maintenance préventive</li>
+                        <li>Recyclage certifié</li>
+                    </ul>
+                </div>
+                <div class="enterprise-pillar">
+                    <h3>Sensibilisation</h3>
+                    <ul>
+                        <li>Formation des employés</li>
+                        <li>Guides de bonnes pratiques</li>
+                        <li>Challenges internes</li>
+                        <li>Communication régulière</li>
+                        <li>Indicateurs visibles</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide-content" data-slide="10">
+            <h2>📜 Normes et Certifications</h2>
+            <div class="certifications-grid">
+                <div class="cert-card">
+                    <h3>ISO 14001</h3>
+                    <p>Management environnemental</p>
+                </div>
+                <div class="cert-card">
+                    <h3>ISO 50001</h3>
+                    <p>Management de l'énergie</p>
+                </div>
+                <div class="cert-card">
+                    <h3>EPEAT</h3>
+                    <p>Évaluation environnementale des produits électroniques</p>
+                </div>
+                <div class="cert-card">
+                    <h3>Energy Star</h3>
+                    <p>Efficacité énergétique</p>
+                </div>
+                <div class="cert-card">
+                    <h3>TCO Certified</h3>
+                    <p>Durabilité des équipements IT</p>
+                </div>
+                <div class="cert-card">
+                    <h3>Blue Angel</h3>
+                    <p>Label écologique allemand</p>
+                </div>
+                <div class="cert-card">
+                    <h3>GR491</h3>
+                    <p>Référentiel Green IT français</p>
+                </div>
+                <div class="cert-card">
+                    <h3>B Corp</h3>
+                    <p>Certification entreprise responsable</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide-content" data-slide="11">
+            <h2>🎯 Objectifs et Actions Concrètes</h2>
+            <div class="actions-timeline">
+                <div class="action-item">
+                    <h3>Court Terme (0-6 mois)</h3>
+                    <ul>
+                        <li>Audit de l'existant</li>
+                        <li>Sensibilisation des équipes</li>
+                        <li>Mise en place de bonnes pratiques simples</li>
+                        <li>Optimisation des emails et stockage</li>
+                        <li>Extinction automatique des postes</li>
+                    </ul>
+                </div>
+                <div class="action-item">
+                    <h3>Moyen Terme (6-18 mois)</h3>
+                    <ul>
+                        <li>Politique d'achat responsable</li>
+                        <li>Migration vers hébergement vert</li>
+                        <li>Éco-conception des applications</li>
+                        <li>Programme de reconditionnement</li>
+                        <li>Formation approfondie</li>
+                    </ul>
+                </div>
+                <div class="action-item">
+                    <h3>Long Terme (18+ mois)</h3>
+                    <ul>
+                        <li>Certification Green IT</li>
+                        <li>Bilan carbone numérique</li>
+                        <li>Objectifs de réduction chiffrés</li>
+                        <li>Innovation durable</li>
+                        <li>Reporting extra-financier</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide-content" data-slide="12">
+            <h2>🌟 Conclusion</h2>
+            <div class="conclusion-container">
+                <div class="key-message">
+                    <h3>L'informatique responsable est un enjeu majeur</h3>
+                    <p>Face à l'explosion du numérique, adopter des pratiques durables n'est plus une option mais une nécessité.</p>
+                </div>
+                <div class="key-points">
+                    <div class="point">
+                        <h4>🌍 Impact Collectif</h4>
+                        <p>Chaque geste compte : utilisateurs, développeurs, entreprises</p>
+                    </div>
+                    <div class="point">
+                        <h4>💡 Innovation</h4>
+                        <p>La contrainte environnementale stimule la créativité</p>
+                    </div>
+                    <div class="point">
+                        <h4>📈 Bénéfices</h4>
+                        <p>Économies, performance, image de marque</p>
+                    </div>
+                    <div class="point">
+                        <h4>🚀 Agir Maintenant</h4>
+                        <p>Le changement commence aujourd'hui</p>
+                    </div>
+                </div>
+                <div class="final-quote">
+                    <p>"Le numérique durable n'est pas une contrainte, c'est une opportunité de repenser nos usages pour un avenir meilleur."</p>
+                </div>
+                <div class="resources">
+                    <h4>Ressources utiles:</h4>
+                    <ul>
+                        <li>GreenIT.fr - Communauté des acteurs du numérique responsable</li>
+                        <li>Institut du Numérique Responsable (INR)</li>
+                        <li>ADEME - Guide pratique écoresponsable</li>
+                        <li>The Shift Project - Rapport sur l'impact environnemental du numérique</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="controls">
+        <button id="toggle-rotation" class="control-btn">⏸ Pause Rotation</button>
+        <button id="toggle-fullscreen" class="control-btn">⛶ Plein Écran</button>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
